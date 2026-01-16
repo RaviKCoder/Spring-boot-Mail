@@ -1,0 +1,57 @@
+
+🟢 TASK 3: Password Reset – OTP Email
+📘 Scenario
+
+When a user forgets password, the system sends an OTP to email.
+
+1️. OtpRequest
+email
+otp
+expiryTime
+
+2️. OtpGenerator
+
+Responsibility
+
+Generate 6-digit OTP
+
+Set expiry
+
+3. OtpMailService
+sendOtpMail(OtpRequest request)
+
+4️. OtpMailServiceImpl
+
+Logic
+
+Validate OTP
+
+Send mail
+
+5️.PasswordResetRunner
+
+Flow
+
+Generate OTP
+
+Trigger mail
+
+📤 Console Output
+=========================
+Password reset requested...
+Generating OTP...
+OTP generated: 648921
+Sending OTP to: user@gmail.com
+OTP email sent successfully!
+OTP valid for 5 minutes.
+
+📧 Email Output (Inbox)
+Subject: Password Reset OTP
+
+Dear User,
+
+Your OTP for password reset is: 648921
+This OTP is valid for 5 minutes.
+
+Do not share this OTP with anyone.
+

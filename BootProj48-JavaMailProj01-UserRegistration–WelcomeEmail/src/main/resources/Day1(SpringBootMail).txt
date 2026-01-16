@@ -1,0 +1,59 @@
+TASK 1: User Registration – Welcome Email
+
+Scenario
+When a new user registers, a Welcome Email is sent automatically.
+
+📂 Class-Wise Structure
+1️.MailConfig
+
+➡ Configures SMTP & JavaMailSender
+
+2️. User
+userId
+name
+email
+username
+
+3️. MailRequest
+to
+subject
+body
+
+4️. MailService
+sendWelcomeMail(User user)
+
+5️.MailServiceImpl
+
+Logic
+
+Build welcome message
+
+Send email
+
+Log status
+
+6️.UserRegistrationRunner
+
+Flow
+
+Create user
+
+Call mail service
+
+📤 Console Output
+======================
+Application started...
+Registering new user: Rahman Khan
+Preparing welcome email...
+Sending email to: rahman@gmail.com
+Welcome email sent successfully!
+
+📧 Email Output (Inbox)
+Subject: Welcome to Our Application
+
+Hello Rahman Khan,
+
+Your account has been created successfully.
+Username: rahman123
+
+Thank you for registering with us!

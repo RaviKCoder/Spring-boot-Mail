@@ -1,0 +1,57 @@
+
+🟢 TASK 2: Order Confirmation Email
+
+📘 Scenario
+After placing an order, the customer receives an Order Confirmation Email.
+
+1️.Order
+orderId
+customerEmail
+productName
+quantity
+totalAmount
+
+2️.OrderMailDTO
+to
+subject
+message
+
+3️.OrderMailService
+sendOrderConfirmation(Order order)
+
+4️. OrderMailServiceImpl
+
+Logic
+
+Format order details
+
+Send confirmation mail
+
+5️. OrderRunner
+
+Flow
+
+Create order
+
+Trigger mail
+
+📤 Console Output
+========================
+Order placed successfully!
+Order ID: ORD1023
+Preparing order confirmation email...
+Sending email to: customer@gmail.com
+Order confirmation email sent!
+
+📧 Email Output (Inbox)
+Subject: Order Confirmation - ORD1023
+
+Dear Customer,
+
+Your order has been placed successfully.
+
+Product: Laptop
+Quantity: 1
+Total Amount: ₹55,000
+
+Thank you for shopping with us!
